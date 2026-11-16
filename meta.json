@@ -1,13 +1,13 @@
 {
- "generated": "2026-10-20T11:10Z",
+ "generated": "2026-11-16T14:13Z",
  "places": {
-  "date": "2026-10-20",
-  "count": 14967,
-  "atm": 4917,
-  "bank": 9313,
-  "fx": 737,
-  "bytes": 1443129,
-  "sha256": "85d2c127739f340b2164e292224a53beb2fad9ae06f526d1d135e981203c0c02"
+  "date": "2026-11-16",
+  "count": 15257,
+  "atm": 4990,
+  "bank": 9516,
+  "fx": 751,
+  "bytes": 1475176,
+  "sha256": "01fdd2ef2736bc96e76bf2b2d1775c86c8e1dd84da5d20502ba6fc5d6e37ba98"
  },
  "banks": {
   "checked": "2026-10-20.2"
